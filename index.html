@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Cities & Countries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Search</h1>
+        <p class="subtitle">Find countries</p>
+
+        <div class="search-wrapper">
+            <div class="search-input-container">
+                <span class="search-icon">🔍</span>
+                <input
+                    type="text"
+                    class="search-input"
+                    id="searchInput"
+                    placeholder="Type to search..."
+                    autocomplete="off"
+                />
+                <div class="status-indicator" id="statusIndicator"></div>
+            </div>
+            <div class="typing-text" id="typingText">Typing...</div>
+        </div>
+
+        <div class="results-container">
+            <ul class="results-list" id="resultsList"></ul>
+            <div class="no-results" id="noResults">No results found</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
